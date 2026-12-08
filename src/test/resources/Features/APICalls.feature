@@ -1,5 +1,5 @@
 Feature: Call API for testing
-  @API @Run
+  @API
   Scenario: The first login
     Given User is redirect to mainPage and use Get Request
     And User checks presents of the entities 7 have 'Michael'

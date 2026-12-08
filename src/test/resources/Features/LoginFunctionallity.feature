@@ -12,4 +12,9 @@ Feature: Login functionality
     And user clicks on Login button
     And user is redirect to homepage
 
+  @UI @Run
   Scenario:Invalid login functionality
+    Given user insert username "Admin1"
+    And user insert password "admin123"
+    When user clicks on Login button
+    Then user have an error message

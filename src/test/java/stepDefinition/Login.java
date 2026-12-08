@@ -66,4 +66,12 @@ public class Login extends AbstractStepDef {
         waitUntil(3);
         sendKey(loginPage.getPasswordField(), getData(PASSWORD).toString());
     }
+
+    @Then("user have an error message")
+    public void userHaveAnErrorMessage() {
+        waitUntil(1);
+        highlightElement(loginPage.getInvalidCredentials());
+        waitUntil(1);
+        Assert.assertEquals("Invalid credentials", loginPage.getInvalidCredentials().getText());
+    }
 }
